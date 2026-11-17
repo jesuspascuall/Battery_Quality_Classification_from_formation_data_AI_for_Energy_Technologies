@@ -1,0 +1,4 @@
+model,train_acc,test_acc,n_test
+"A + PCA(2) (final, k=11)",0.8214285714285714,0.75,8
+"A + PCA(2), k=5 (paper)",0.8928571428571429,0.875,8
+Rule fast → good (reference),0.9285714285714286,1.0,8
