@@ -20,8 +20,8 @@ dist/
 # Third-party paper (copyrighted, not redistributable)
 Intro/Zou et al.*
 
-# Claude Code local settings
-.claude/settings.local.json
+# Claude Code
+.claude/
 
 # Editors / OS
 .vscode/
